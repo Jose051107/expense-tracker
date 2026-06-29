@@ -1,0 +1,42 @@
+body {
+    max-width: 600px;
+    margin: auto;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    transition: 0.3s;
+}
+
+h1,
+h2,
+h3 {
+    text-align: center;
+}
+
+input,
+select,
+button {
+    width: 100%;
+    padding: 10px;
+    margin: 5px 0;
+    box-sizing: border-box;
+}
+
+li {
+    list-style: none;
+    border: 1px solid #ccc;
+    padding: 10px;
+    margin: 5px 0;
+}
+
+.dark {
+    background-color: black;
+    color: white;
+}
+
+.dark input,
+.dark select,
+.dark button {
+    background-color: #333;
+    color: white;
+    border: 1px solid #777;
+}
